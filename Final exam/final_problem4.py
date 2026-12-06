@@ -6,7 +6,8 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path.home() / "Downloads"))
-import final_problem3 as p3
+
+import final_problem3_new as p3
 
 # Problem 4: Local empirical pseudopotential
 
