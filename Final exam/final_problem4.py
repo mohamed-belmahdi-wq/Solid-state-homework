@@ -3,9 +3,7 @@ import matplotlib.pyplot as plt
 from scipy.linalg import eigh
 from scipy.optimize import minimize_scalar
 from pathlib import Path
-import sys
 
-sys.path.insert(0, str(Path.home() / "Downloads"))
 
 import final_problem3_new as p3
 
